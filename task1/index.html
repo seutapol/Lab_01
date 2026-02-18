@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <title>jQuery Toggle</title>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <style>
+            .highlight{
+                background-color: yellow;
+            }
+        </style>
+    </head>
+    <body>
+    
+    <button id="toggleBtn"> Toggle Highlight</button>
+
+    <p id="text">
+        React vs jQuery example
+    </p>
+
+    <script>
+    $(document).ready(function() {
+        $("#toggleBtn").click(function() {
+            $("#text").toggleClass("highlight");
+        });
+    });
+    </script>
+
+    </body>
+</html>
